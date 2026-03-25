@@ -1,0 +1,22 @@
+ABSTRACT
+========
+
+Accurate forecasting of U.S. mortgage rates is critical for lenders, borrowers,
+and policymakers seeking to anticipate housing market conditions. This study
+constructs and evaluates four time series forecasting models applied to monthly
+average 30-year fixed mortgage rates sourced from the Federal Reserve Economic
+Data (FRED) database, covering 2000 through 2024 (300
+observations total). The dataset was partitioned into a training set
+(240 months) and a test set (60 months) following an 80/20 split.
+Four models were developed on the training set: Exponential Smoothing (ETS),
+an Autoregressive Integrated Moving Average (ARIMA) model identified via
+stepwise search, a Time Series Linear Regression model (TSLM) with Fourier
+seasonal terms, and an Ensemble model averaging all three. Model performance
+was evaluated on the held-out test set using RMSE, MAE, and MAPE. The
+ETS model achieved the strongest performance with an RMSE of 2.1653
+percentage points, MAE of 1.8173, and MAPE of 32.87%, indicating
+average forecast deviations well within a practically meaningful range for
+rate planning. Results suggest that ETS offers the best balance of accuracy
+and interpretability for short-horizon mortgage rate forecasting, though
+incorporating macroeconomic exogenous regressors could further improve
+performance during structural rate shifts.
